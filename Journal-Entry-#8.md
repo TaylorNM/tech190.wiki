@@ -1,0 +1,5 @@
+This week I've been planning out the technical side of my game. It's been helpful to break everything down into bullet points to visually break up the needs into smaller, more attainable chunks. I've already accomplished some of it too, which indicates that I'm (hopefully) making good progress. I know I'm being a bit ambitious with my project, but looking at what I need to make, I actually think it will be pretty straightforward. 
+
+One of the biggest challenges has been my commitment to doing everything myself, including all of the assets. I luckily have some prior experience with pixel art and animation, but this gives me a whole new respect for one or two person indie dev teams. They really do have to wear a lot of hats! My next biggest creative challenge will be creating and implementing some music, which will be fun but difficult as I'm far from being a composer. And of course, a good song isn't worth much if I can't properly add it into the game. 
+
+Overall, I'm enjoying the challenges I'm facing, and I'm happy that this class is helping me stick to a single project over the course of a couple of months.  
